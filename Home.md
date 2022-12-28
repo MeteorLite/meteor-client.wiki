@@ -1,0 +1,6 @@
+Welcome to the meteor-client wiki!  
+
+Meteor differs from RuneLite in a number of ways...  
+This wiki will serve as a guide for building, running, and scripting for Meteor.  
+  
+Contributions to this wiki would be greatly appreciated!
