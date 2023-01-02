@@ -39,7 +39,7 @@ class ExamplePlugin : Plugin() {
 First off, we should unpack the differences between a RuneLite plugin and a kotlin Meteor plugin using the example above
 
 - Some import packages may be different!
-- Managers can be either be called directly, or from Main
+- Managers can either be called directly, or from Main
 - Some things are provided for plugins automatically, such as client, overlayManager, etc
 - @Subscribe no longer exists, instead you override the functions (this allows autocomplete to function with events!)
 - Overlays are managed automatically (you can still deal with overlayManager manually if it suits your needs)
